@@ -1,0 +1,35 @@
+{% extends 'eventos/base.html' %}
+
+{% load static %}
+
+{% block title %}
+Inicio | Portal de eventos
+{% endblock %}
+
+{% block content %}
+
+
+<section class="container">
+    <div class=" p-5">
+        <h1>Descubra eventos e reserve seu lugar</h1>
+        <p>Consulte palestras, oficinas, shows e exposições organizados pelo centro cultural.</p>
+    <button class="btn-solid" type="button">Ver eventos
+
+
+    </button>
+    </div>
+
+    <div>
+        <h1>Eventos em destaque</h1>
+        <img src="{% static 'img/Salão.avif'%}" class="img-fluid" alt="...">
+        <h2>Festival de Música</h2>
+        <p>Apresentações de artistas locais</p>
+
+    </div>
+</section>
+
+
+
+
+
+{% endblock %}
